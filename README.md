@@ -1,6 +1,8 @@
-# 404Vibe 퀴즈 하루 한 문제
+# interview
 
-[404Vibe](https://404vibe.app/quizzes) 실무형 IT 퀴즈(총 154문제)를 하루에 한 문제씩 풀고 정리하는 기록입니다.
+기술 면접 대비를 위한 레포지토리입니다.
+
+[404Vibe](https://404vibe.app/quizzes) 실무형 IT 퀴즈(총 154문제)를 하루에 한 문제씩 풀고 정리 (현재 진행중)
 
 ## 규칙
 - 하루 한 문제, `notes/NNN-제목.md` 로 기록
